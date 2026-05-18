@@ -1,0 +1,4 @@
+title: MC Plugin Update Notifier
+description: Multi-source update checker library for Minecraft plugins
+theme: minima
+markdown: kramdown
