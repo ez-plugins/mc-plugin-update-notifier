@@ -1,4 +1,6 @@
-# Spigot Legacy Platform
+---
+title: Spigot Legacy Platform
+---
 
 Class: `SpigotLegacyUpdateChecker`
 

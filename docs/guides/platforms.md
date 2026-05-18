@@ -1,13 +1,15 @@
-# Platform Guides
+---
+title: Platform Guides
+---
 
 Detailed option docs per platform:
 
-- [GitHub Releases options](../platforms/github.md)
-- [Modrinth options](../platforms/modrinth.md)
-- [Hangar options](../platforms/hangar.md)
-- [Spigot legacy options](../platforms/spigot.md)
-- [CurseForge options](../platforms/curseforge.md)
-- [Maven metadata options](../platforms/maven-metadata.md)
+- [GitHub Releases options](../platforms/github.html)
+- [Modrinth options](../platforms/modrinth.html)
+- [Hangar options](../platforms/hangar.html)
+- [Spigot legacy options](../platforms/spigot.html)
+- [CurseForge options](../platforms/curseforge.html)
+- [Maven metadata options](../platforms/maven-metadata.html)
 
 ## GitHub Releases
 

@@ -1,4 +1,6 @@
-# MC Plugin Update Notifier
+---
+title: Documentation Home
+---
 
 Developer-friendly Java update checker library for Minecraft plugins.
 
@@ -18,9 +20,9 @@ Developer-friendly Java update checker library for Minecraft plugins.
 
 ## Documentation
 
-- [Getting started](./guides/getting-started.md)
-- [Chaining and fallback](./guides/chaining.md)
-- [Platform guides](./guides/platforms.md)
-- [Platform option reference](./platforms/github.md)
-- [API reference](./reference/api.md)
-- [Publishing and releases](./guides/publishing.md)
+- [Getting started](./guides/getting-started.html)
+- [Chaining and fallback](./guides/chaining.html)
+- [Platform guides](./guides/platforms.html)
+- [Platform option reference](./platforms/github.html)
+- [API reference](./reference/api.html)
+- [Publishing and releases](./guides/publishing.html)

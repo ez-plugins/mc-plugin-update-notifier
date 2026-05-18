@@ -1,4 +1,6 @@
-# GitHub Releases Platform
+---
+title: GitHub Releases Platform
+---
 
 Class: `UpdateChecker`
 
