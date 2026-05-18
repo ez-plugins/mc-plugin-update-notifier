@@ -1,4 +1,6 @@
-# CurseForge Platform
+---
+title: CurseForge Platform
+---
 
 Class: `CurseForgeUpdateChecker`
 

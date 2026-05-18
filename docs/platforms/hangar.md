@@ -1,4 +1,6 @@
-# Hangar Platform
+---
+title: Hangar Platform
+---
 
 Class: `HangarUpdateChecker`
 

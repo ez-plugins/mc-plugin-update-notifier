@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+</head>
+<body>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="docs-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <p class="docs-tagline">{{ site.description }}</p>
+    </div>
+  </header>
+
+  <main class="docs-shell">
+    <aside class="docs-sidebar">
+      <nav>
+        <h2>Overview</h2>
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/guides/getting-started.html' | relative_url }}">Getting Started</a>
+        <a href="{{ '/guides/chaining.html' | relative_url }}">Chaining</a>
+        <a href="{{ '/guides/platforms.html' | relative_url }}">Platform Guides</a>
+        <a href="{{ '/reference/api.html' | relative_url }}">API Reference</a>
+        <a href="{{ '/guides/publishing.html' | relative_url }}">Publishing</a>
+
+        <h2>Platform Options</h2>
+        <a href="{{ '/platforms/github.html' | relative_url }}">GitHub</a>
+        <a href="{{ '/platforms/modrinth.html' | relative_url }}">Modrinth</a>
+        <a href="{{ '/platforms/hangar.html' | relative_url }}">Hangar</a>
+        <a href="{{ '/platforms/spigot.html' | relative_url }}">Spigot</a>
+        <a href="{{ '/platforms/curseforge.html' | relative_url }}">CurseForge</a>
+        <a href="{{ '/platforms/maven-metadata.html' | relative_url }}">Maven Metadata</a>
+      </nav>
+    </aside>
+
+    <section class="docs-content">
+      {% if page.title %}
+        <h1>{{ page.title }}</h1>
+      {% endif %}
+      {{ content }}
+    </section>
+  </main>
+</body>
+</html>

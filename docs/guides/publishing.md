@@ -1,4 +1,6 @@
-# Publishing and Releases
+---
+title: Publishing and Releases
+---
 
 ## GitHub Packages
 

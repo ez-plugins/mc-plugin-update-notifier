@@ -1,4 +1,6 @@
-# Chaining and Fallback
+---
+title: Chaining and Fallback
+---
 
 Use `ChainedUpdateChecker` when you want one source as primary and one or more backups.
 

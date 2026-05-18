@@ -1,4 +1,6 @@
-# Maven Metadata Platform
+---
+title: Maven Metadata Platform
+---
 
 Class: `MavenMetadataUpdateChecker`
 

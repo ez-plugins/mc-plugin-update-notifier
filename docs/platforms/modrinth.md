@@ -1,4 +1,6 @@
-# Modrinth Platform
+---
+title: Modrinth Platform
+---
 
 Class: `ModrinthUpdateChecker`
 
